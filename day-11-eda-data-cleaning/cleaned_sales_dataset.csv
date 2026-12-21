@@ -1,0 +1,12 @@
+Order_ID,Customer,City,Category,Quantity,Price,Discount,Total_Amount,Net_Revenue
+101,Asha,Pune,Electronics,1,15000,500.0,15000,14500.0
+102,Rohan,Mumbai,Clothing,2,1200,300.0,2400,2100.0
+103,Meera,Nagpur,Home,1,2500,200.0,2500,2300.0
+104,Kabir,Pune,Electronics,3,8000,300.0,24000,23700.0
+105,Priya,Nashik,Books,2,450,0.0,900,900.0
+106,Asha,Pune,Electronics,1,18000,1000.0,18000,17000.0
+107,Rohan,Mumbai,Clothing,4,900,100.0,3600,3500.0
+108,Meera,Nagpur,Home,2,3200,300.0,6400,6100.0
+109,Kabir,Pune,Electronics,1,12000,400.0,12000,11600.0
+110,Priya,Unknown,Books,3,600,50.0,1800,1750.0
+111,Dev,Pune,Electronics,2,95000,500.0,190000,189500.0
